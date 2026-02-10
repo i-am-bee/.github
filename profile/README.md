@@ -56,13 +56,13 @@ Deploy and share agents with open infrastructure, free from framework or vendor 
 
 Want to create your own AI agents? Start with the framework.
 
-[Framework Quickstart →](https://framework.beeai.dev/quickstart)
+[Framework Quickstart →](https://framework.beeai.dev/introduction/quickstart)
 
 ### Deploying & Sharing Agents
 
 What to deploy and share your AI agents with others? Check out Agent Stack.
 
-[Agent Stack Quickstart →](https://agentstack.beeai.dev/quickstart)
+[Agent Stack Quickstart →](https://agentstack.beeai.dev/stable/introduction/quickstart)
 
 ---
 
